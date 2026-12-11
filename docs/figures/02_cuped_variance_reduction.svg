@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380">
+<rect width="920" height="380" fill="#ffffff"/>
+<text x="48" y="34" font-family="Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">CUPED Variance Reduction on Annual-First Paywall Test</text>
+<text x="48" y="54" font-family="Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6b7280">Pre-experiment engagement correlation rho = 0.68 cuts SE^2 by 46.9% (1.88x faster readout)</text>
+<text x="90" y="82" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">90-Day Net Revenue Lift ($ / User, 95% CI)</text>
+<line x1="90.0" y1="96" x2="90.0" y2="306" stroke="#e5e7eb" stroke-width="1.0"/>
+<text x="90.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">$-0.15</text>
+<line x1="160.0" y1="96" x2="160.0" y2="306" stroke="#374151" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="160.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">$+0.00</text>
+<line x1="230.0" y1="96" x2="230.0" y2="306" stroke="#e5e7eb" stroke-width="1.0"/>
+<text x="230.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">$+0.15</text>
+<line x1="300.0" y1="96" x2="300.0" y2="306" stroke="#e5e7eb" stroke-width="1.0"/>
+<text x="300.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">$+0.30</text>
+<line x1="370.0" y1="96" x2="370.0" y2="306" stroke="#e5e7eb" stroke-width="1.0"/>
+<text x="370.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">$+0.45</text>
+<line x1="440.0" y1="96" x2="440.0" y2="306" stroke="#e5e7eb" stroke-width="1.0"/>
+<text x="440.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">$+0.60</text>
+<text x="80" y="162" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">Raw Welch</text>
+<line x1="155.0" y1="158" x2="357.3" y2="158" stroke="#475569" stroke-width="3.2"/>
+<line x1="155.0" y1="151" x2="155.0" y2="165" stroke="#475569" stroke-width="2"/>
+<line x1="357.3" y1="151" x2="357.3" y2="165" stroke="#475569" stroke-width="2"/>
+<circle cx="256.1" cy="158" r="5.5" fill="#475569"/>
+<text x="256.1" y="144" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#475569">+0.21 | p = 0.0625 (n.s.)</text>
+<text x="80" y="244" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">CUPED</text>
+<line x1="174.3" y1="240" x2="321.7" y2="240" stroke="#2563eb" stroke-width="3.2"/>
+<line x1="174.3" y1="233" x2="174.3" y2="247" stroke="#2563eb" stroke-width="2"/>
+<line x1="321.7" y1="233" x2="321.7" y2="247" stroke="#2563eb" stroke-width="2"/>
+<circle cx="248.0" cy="240" r="5.5" fill="#2563eb"/>
+<text x="248.0" y="226" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#2563eb">+0.19 | p = 0.0193 (sig)</text>
+<text x="520" y="82" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">Sample Size Saved vs. Pre-Experiment Correlation</text>
+<line x1="520" y1="306.0" x2="870" y2="306.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="512" y="310.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">0%</text>
+<line x1="520" y1="253.5" x2="870" y2="253.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="512" y="257.5" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">25%</text>
+<line x1="520" y1="201.0" x2="870" y2="201.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="512" y="205.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">50%</text>
+<line x1="520" y1="148.5" x2="870" y2="148.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="512" y="152.5" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">75%</text>
+<line x1="520" y1="96.0" x2="870" y2="96.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="512" y="100.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">100%</text>
+<text x="520.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">0.0</text>
+<text x="590.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">0.2</text>
+<text x="660.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">0.4</text>
+<text x="730.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">0.6</text>
+<text x="800.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">0.8</text>
+<text x="870.0" y="322" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#6b7280">1.0</text>
+<line x1="520" y1="306" x2="870" y2="306" stroke="#374151" stroke-width="1.2"/>
+<polyline fill="none" stroke="#0d9488" stroke-width="2.5" points="520.0,306.0 527.0,305.9 534.0,305.7 541.0,305.2 548.0,304.7 555.0,303.9 562.0,303.0 569.0,301.9 576.0,300.6 583.0,299.2 590.0,297.6 597.0,295.8 604.0,293.9 611.0,291.8 618.0,289.5 625.0,287.1 632.0,284.5 639.0,281.7 646.0,278.8 653.0,275.7 660.0,272.4 667.0,269.0 674.0,265.3 681.0,261.6 688.0,257.6 695.0,253.5 702.0,249.2 709.0,244.8 716.0,240.1 723.0,235.4 730.0,230.4 737.0,225.3 744.0,220.0 751.0,214.5 758.0,208.9 765.0,203.1 772.0,197.1 779.0,191.0 786.0,184.7 793.0,178.2 800.0,171.6 807.0,164.8 814.0,157.8 821.0,150.7 828.0,143.4 835.0,135.9 842.0,128.3 849.0,120.4 856.0,112.5 863.0,104.3 870.0,96.0"/>
+<circle cx="759.6" cy="207.6" r="5.5" fill="#2563eb"/>
+<text x="751.6" y="197.6" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#2563eb">This test: -46.9% N</text>
+<text x="695.0" y="342" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#6b7280">|Corr(X_pre, Y_post)|</text>
+</svg>
